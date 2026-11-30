@@ -6,6 +6,7 @@
 
     public class ATMGui extends JFrame {
 
+
         // ----- account data (stored in variables, resets when program closes) -----
         private String fullName = "";
         private String pin = "";
@@ -54,6 +55,7 @@
             panel.add(makeMenuButton("Cash Withdrawal", "Allows users to withdraw money.", "withdraw"));
             panel.add(makeMenuButton("Transaction History", "Displays previous transactions.", "history"));
             panel.add(makeMenuButton("Logout", "Safely ends the ATM session.", "logout"));
+            System.out.println("ERNIE HECHANOVA");
             return panel;
         }
 
